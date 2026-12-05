@@ -50,7 +50,3 @@ I bridge the gap between **Business Intelligence** and **Applied AI Research**, 
 - **BSc in Computer Engineering (Software Engineering)** — *Azad University*, 2012
 
 ---
-
-## 📈 GitHub Stats
-
-![Neda's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nedasaberitabar&show_icons=true&theme=tokyonight&hide_border=true)
